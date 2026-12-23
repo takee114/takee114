@@ -2,7 +2,7 @@ Welcome to my GitHub profile! I'm a software developer with experience in variou
 
 ## 🚀 About Me
 
-- 💻 **Skills**: C++, Java, Python, HTML/CSS, JavaScript,event driven architecture,microservice architecture,payment,healthcare system
+- 💻 **Skills**: C++, Java, Python, HTML/CSS, JavaScript,event driven architecture,microservice architecture,payment,healthcare system,ERP
 - 🛠️ **Databases**: MySQL, Oracle, Firebase, MongoDB,postgresdb
 - 🛠️ **APIs**: Node.js/Express,fastify
 - 
